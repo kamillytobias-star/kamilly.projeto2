@@ -53,4 +53,57 @@ body{
     background:var(--secundaria);
 }
 .botao-leitura{background:#28a745;
+    color:white;
+    border:none;
+}
+/*1.Inicio: Banner com Botão deAjuda*/
+.banner{
+    background-color:var(--primaria);
+    color:white;
+    padding:5opx 20px;
+    text-align:center;
+    border-bottom:10px solid var(--secundaria);
+}
+.banner h1{
+    font-size: 2.5rem;
+    margin-bottom:20px;
+    padding-top:70px;
+}
+.botao-ajuda{
+    display: inline-block;
+    background-color:var(--perigo);
+    color:white;
+    padding:20px 40px;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:50px;
+    font-size:1.5rem;
+    border:4px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition:transform 0.2s;
+}
+.botao-ajuda:active{
+    transform:scale(0.95);
+}
+.conteudo{
+    max-width:900px;
+    margin:0 auto;
+    padding:20px;
+}
+.modal-fundo{
+    display:none;
+    position:fixed;
+    z-index:1000;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background-color:rgba(0,0,0,0.7);
+}
+/*O que fazer agora?*/
+.modal-conteudo{
+    background-color:#fff9e6;
+    padding:40px;
+    border-radius: 15px;
+    border:2px dashed var(--primaria);
 }
